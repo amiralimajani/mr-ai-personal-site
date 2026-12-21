@@ -1,0 +1,17 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local archives
+*.zip
+
+# Agent folders
+.freebuff/
+.claude/
+.agents/
+.cloud-attachments/
+
+# Logs
+*.log
